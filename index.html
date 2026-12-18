@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0e">
+<title>Death’s Wager — Gameplay Trailer &amp; Full Playthrough</title>
+<meta name="description" content="Watch the English trailer or the complete 31-stop playthrough of Death’s Wager, a dark fantasy deckbuilder.">
+<meta property="og:image" content="https://nirvana-ort.github.io/deaths-wager-media/trailer.jpg">
+<meta property="og:title" content="Death’s Wager — Gameplay Trailer &amp; Full Playthrough">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ecc48b;--ivory:#fff0da;--muted:#c3b6a7;--line:#a47c4b66;--serif:Georgia,'Times New Roman','Songti SC','SimSun',serif}
+body{margin:0;background:radial-gradient(ellipse at 82% 12%,#291b1c80,transparent 46%),radial-gradient(ellipse at 20% 60%,#15202c77,transparent 60%),#09090d;color:var(--ivory);font:16px/1.5 var(--serif);min-height:100svh}
+main{width:min(1430px,92%);margin:auto;padding:clamp(18px,5vh,68px) 0 38px}
+header,.brand,.languages,.cap,.top,.caption{display:flex;align-items:center}
+header,.top,.caption{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:clamp(15px,3vh,36px)}
+.brand{gap:16px}
+h1{margin:0;font-weight:400;letter-spacing:.11em;font-size:clamp(19px,2.25vw,37px);text-transform:uppercase}
+.mark{height:1.9em;width:auto;color:var(--gold);font-size:clamp(19px,2vw,33px)}
+a,button{color:inherit;font:inherit;text-decoration:none;cursor:pointer}
+button{background:transparent;border:0;padding:0}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.languages{gap:12px;font:14px/1.4 system-ui,sans-serif;letter-spacing:.1em}
+.languages button{color:#b8afa6;padding:8px 2px}
+.languages button[aria-pressed=true],.languages button:hover{color:var(--gold)}
+.languages i{width:1px;height:12px;background:var(--line)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,26vw,382px);align-items:center;gap:clamp(26px,3.2vw,62px);margin:clamp(22px,5vh,62px) 0 28px}
+.screen{position:relative;aspect-ratio:16/9;background:#040407;box-shadow:0 22px 60px #0009,0 0 0 1px #bc905969;min-width:0}
+video{width:100%;height:100%;object-fit:contain;display:block}
+#start{position:absolute;inset:0;display:grid;place-content:center;background:linear-gradient(180deg,transparent 60%,#06050d33);transition:background-color .25s}
+#start span{width:clamp(59px,6.2vw,92px);aspect-ratio:1;border-radius:50%;border:1px solid var(--gold);outline:1px solid #ecc48b88;outline-offset:6px;display:grid;place-content:center;background:#0d0909cf;box-shadow:0 0 30px #0008;transition:transform .25s,color .2s,background .2s;color:var(--gold)}
+#start span:after,.flag:after{content:"";border-left:1em solid currentColor;border-top:.67em solid transparent;border-bottom:.67em solid transparent;display:block;margin-left:.2em}
+#start:hover span{transform:scale(1.06);color:#190f08;background:var(--gold)}
+#start[hidden],[hidden]{display:none!important}
+.cap,.meta,.duration,.caption,.chapter time,summary,.fallback{font-family:system-ui,'Microsoft YaHei',sans-serif}
+.cap{font-size:12px;line-height:1.5;text-transform:uppercase;letter-spacing:.2em;gap:13px;color:var(--gold);margin:0 0 20px}
+.cap:after{height:1px;content:'';background:linear-gradient(90deg,#987345aa,transparent);flex:1}
+.picker{display:grid;gap:14px}
+.film{display:block;position:relative;padding:clamp(17px,1.55vw,26px);border:1px solid #ad8e6838;background:#11101688;transition:background .2s,border-color .2s}
+.film:hover{background:#302424ab;border-color:#a38359}
+.film[aria-current=true]{border-color:#caa265b8;background:linear-gradient(110deg,#432c21a8,#21191a66);box-shadow:inset 3px 0 var(--gold)}
+.top{gap:8px;color:var(--muted);font-size:clamp(19px,1.6vw,25px)}
+.film[aria-current=true] .top,.film:hover .top{color:var(--ivory)}
+.duration, time{font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.04em;color:var(--gold)}
+.meta{display:block;color:var(--muted);font-size:13px;margin-top:7px}
+.caption{justify-content:flex-start;gap:14px;font-size:14px;line-height:1.75;margin:22px 0 0;color:var(--muted)}
+.flag{display:flex;font-size:9px;color:var(--gold)}
+details{border-top:1px solid var(--line);padding-top:18px;margin:24px 0 0}
+summary{cursor:pointer;color:var(--gold);font-size:15px;letter-spacing:.05em;width:fit-content}
+#chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:16px}
+.chapter{text-align:left;display:flex;align-items:center;gap:14px;font-size:17px;border:1px solid #eed6b32a;padding:11px 14px}
+.chapter:hover,.chapter[aria-current=true]{color:var(--ivory);background:#9c734027;border-color:#ac8b67}
+.fallback{margin:14px 0 0;color:var(--gold);font-size:14px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:990px){
+main{width:min(92%,820px);padding-top:22px}
+.layout{display:block;margin-top:24px}
+aside{margin-top:26px}
+.picker{grid-template-columns:1fr 1fr}
+.film{padding:16px}.cap{margin-bottom:14px}.caption{margin-top:14px}
+}
+@media(max-width:620px){
+main{width:93%}.brand{gap:7px}h1{letter-spacing:.045em;font-size:clamp(16px,4.85vw,22px)}
+.languages{font-size:13px;gap:7px}.mark{height:28px}
+.picker{grid-template-columns:1fr;gap:10px}.top{font-size:20px}.film{padding:12px 17px}
+.layout{margin-top:19px}aside{margin-top:23px}
+.meta{margin-top:4px}.caption{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">
+<svg class="mark" viewBox="0 0 72 72" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.45">
+<path d="M36 3 42 23 63 36 42 49 36 69 30 49 9 36 30 23Z"/>
+<path d="M14 14 33 27 58 14 45 36 58 58 36 45 14 58 27 36Z" opacity=".65"/>
+<circle cx="36" cy="36" r="25"/>
+<path d="M9 36Q36 7 63 36Q36 65 9 36Z" fill="#160e12"/>
+<circle cx="36" cy="36" r="12"/>
+<path d="M36 26 40 36 36 46 32 36Z" fill="currentColor"/>
+</svg>
+<h1>Death’s Wager</h1>
+</div>
+<div class="languages" role="group" aria-label="Language">
+<button id="en" lang="en" aria-pressed="true">EN</button><i></i><button id="zh" lang="zh-Hans" aria-pressed="false">中文</button>
+</div>
+</header>
+<div class="layout">
+<div>
+<div class="screen">
+<video id="video" playsinline preload="none" controls controlslist="nodownload" poster="trailer.jpg" src="trailer.mp4" aria-label="Gameplay Trailer"></video>
+<button id="start" hidden aria-label="Play"><span></span></button>
+</div>
+<a id="fallback" class="fallback" href="trailer.mp4" hidden>Open the video directly</a>
+</div>
+<aside>
+<p class="cap" id="heading">Videos</p>
+<nav class="picker" aria-labelledby="heading">
+<a class="film" href="#trailer" aria-current="true">
+<span class="top"><span id="t0">Gameplay Trailer</span><span class="duration">00:55</span></span>
+<span class="meta" id="m0">English · 1080p</span>
+</a>
+<a class="film" href="#playthrough" aria-current="false">
+<span class="top"><span id="t1">Full Playthrough</span><span class="duration">10:24</span></span>
+<span class="meta" id="m1">Simplified Chinese · 900p · Ending spoilers</span>
+</a>
+</nav>
+<p class="caption"><span class="flag" aria-hidden="true"></span><span id="description">Each card offers a gift. Turn it over to see the price.</span></p>
+</aside>
+</div>
+<details id="contents" hidden><summary id="chapterTitle">12 chapters · Includes the ending</summary><div id="chapters"></div></details>
+<noscript><p><a href="trailer.mp4">English trailer</a> · <a href="playthrough.mp4">完整实机 · Full playthrough</a></p></noscript>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const player=$('video'),start=$('start'),films=Array.from(document.querySelectorAll('.film'));
+const rows=[
+[0,'Awakening at the Ferry','渡口醒来'],
+[50.166667,'Two Faces and Reversal','双面牌与代价转嫁'],
+[90.833333,'Events and Relics','奇遇与遗珍'],
+[158.533333,'Upgrades and the Gatekeeper','强化与渡口守门人'],
+[199.233333,'City of Greed','贪欲之城'],
+[301.033333,'King of Gold','万金之王'],
+[334.2,'Forest of Regret','遗憾之森'],
+[367.333333,'Building the Deck','归途 · 选牌与实战'],
+[440.5,'Ashen Queen','枯木王后'],
+[477.066667,'The Mortal Gate','人间大门'],
+[531.333333,'Death','死神'],
+[594.3,'Epilogue','尾声']
+];
+const names=['trailer','playthrough'];
+let selected=-1,cn=/^zh/i.test(navigator.language),seekTo=null;
+function clock(t){
+ const s=Math.round(t);
+ return [Math.floor(s/60),s%60].map(n=>String(n).padStart(2,'0')).join(':');
+}
+function highlight(){
+ if(selected!==1)return;
+ const now=seekTo??player.currentTime;
+ Array.from($('chapters').children).forEach((el,i)=>el.setAttribute('aria-current',String(now>=rows[i][0]&&(!rows[i+1]||now<rows[i+1][0]))));
+}
+function translate(){
+ document.documentElement.lang=cn?'zh-Hans':'en';
+ $('en').setAttribute('aria-pressed',String(!cn));$('zh').setAttribute('aria-pressed',String(cn));
+ const labels=cn?
+ {heading:'游戏视频',t0:'玩法宣传片',m0:'全英文 · 1080p',t1:'完整实机',m1:'简体中文 · 900p · 含结局',chapterTitle:'查看 12 个章节 · 含结局剧透',fallback:'直接打开视频'}:
+ {heading:'Videos',t0:'Gameplay Trailer',m0:'English · 1080p',t1:'Full Playthrough',m1:'Simplified Chinese · 900p · Ending spoilers',chapterTitle:'12 chapters · Includes the ending',fallback:'Open the video directly'};
+ for(const [key,val] of Object.entries(labels))$(key).textContent=val;
+ const title=labels['t'+selected];
+ document.title='Death’s Wager — '+title;
+ player.setAttribute('aria-label',title);start.setAttribute('aria-label',(cn?'播放':'Play ')+title);
+ $('description').textContent=selected===1?(cn?'从冥河渡口走到人间大门。全程 31 站，13 场战斗。':'From the ferry to the Mortal Gate. All 31 stops and 13 battles.'):(cn?'每张牌的正面都是馈赠。翻到背面，看看它的代价。':'Each card offers a gift. Turn it over to see the price.');
+ Array.from($('chapters').children).forEach((el,i)=>el.lastChild.textContent=rows[i][cn?2:1]);
+}
+function launch(){
+ start.hidden=true;player.controls=true;
+ const source=player.src;
+ player.play().catch(error=>{
+  if(player.src===source && error.name!=='AbortError')$('fallback').hidden=false;
+ });
+}
+function choose(index){
+ if(selected===index)return;
+ selected=index;seekTo=null;player.pause();player.controls=false;
+ $('fallback').hidden=true;start.hidden=false;
+ const key=names[index];
+ player.poster=key+'.jpg';player.src=key+'.mp4';
+ $('fallback').href=key+'.mp4';
+ films.forEach((el,i)=>el.setAttribute('aria-current',String(i===index)));
+ $('contents').hidden=index!==1;
+ if(index===0)$('contents').open=false;
+ translate();highlight();
+}
+for(const [seconds] of rows){
+ const b=document.createElement('button'),t=document.createElement('time');
+ b.className='chapter';t.textContent=clock(seconds);
+ b.append(t,document.createElement('span'));
+ b.onclick=()=>{
+  if(player.readyState>=1)player.currentTime=seconds;else seekTo=seconds;
+  launch();highlight();
+  if(player.getBoundingClientRect().top<0)player.scrollIntoView({block:'center'});
+ };
+ $('chapters').appendChild(b);
+}
+player.addEventListener('loadedmetadata',()=>{if(seekTo!==null){player.currentTime=seekTo;seekTo=null;}});
+player.addEventListener('timeupdate',highlight);
+player.addEventListener('error',()=>{$('fallback').hidden=false;start.hidden=true;player.controls=true;});
+player.addEventListener('playing',()=>{$('fallback').hidden=true;start.hidden=true;player.controls=true;});
+start.onclick=launch;
+$('zh').onclick=()=>{cn=true;translate();};
+$('en').onclick=()=>{cn=false;translate();};
+function route(){choose(location.hash==='#playthrough'?1:0);}
+window.addEventListener('hashchange',route);
+films.forEach((el,i)=>el.onclick=e=>{
+ if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ e.preventDefault();history.replaceState(null,'',el.hash);choose(i);launch();
+});
+route();
+</script>
+</body>
+</html>
